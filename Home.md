@@ -1,6 +1,6 @@
 Welcome to the Ultrasonic-HC-SR04 wiki
 
-* [Change defauld TimeOut]()
+* [Change defauld TimeOut](https://github.com/fzara/Ultrasonic-HC-SR04/wiki/How-to-change-the-default-timeout)
 * [How to plug the Ultrasonic HC-SR04 into the Arduino using the example PlugAndPlay](https://github.com/elrodri/Ultrasonic-HC-SR04/wiki/Plug-&-Play)
 
 
